@@ -1,0 +1,4 @@
+Teste 1: Criar tarefa - OK
+Teste 2: Contador de tarefas no menu - OK
+Teste 3: Confirmação ao deletar (sim/não) - OK
+Twste 4: sair: ok
