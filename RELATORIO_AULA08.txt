@@ -1,4 +1,0 @@
-Teste 1- Criação de tarefa: ok
-Teste 2- Listar tarefas: ok
-Teste 3- Remover tarefa: ok
-Teste-4: Emcerrar sistema: ok
